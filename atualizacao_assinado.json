@@ -1,15 +1,15 @@
 {
   "dados": {
-    "versao": "1.6.32",
-    "url": "https://github.com/damoreu/emissor-nfse/releases/download/v1.6.32/EmissorNFSe-1.6.32.zip",
+    "versao": "1.6.33",
+    "url": "https://github.com/damoreu/emissor-nfse/releases/download/v1.6.33/EmissorNFSe-1.6.33.zip",
     "urls": [
-      "https://github.com/damoreu/emissor-nfse/releases/download/v1.6.32/EmissorNFSe-1.6.32.zip",
-      "https://raw.githubusercontent.com/damoreu/emissor-nfse/pacotes/EmissorNFSe-1.6.32.zip"
+      "https://github.com/damoreu/emissor-nfse/releases/download/v1.6.33/EmissorNFSe-1.6.33.zip",
+      "https://raw.githubusercontent.com/damoreu/emissor-nfse/pacotes/EmissorNFSe-1.6.33.zip"
     ],
-    "sha256": "a8e7509750c51119bffa17bb51c7b4abbfe0cfa2a3cfd1360c33c94d0d370252",
-    "tamanho": 54057020,
-    "notas": "Versão 1.6.32 — o formato novo da NFS-e agora entra em 07/12/2026, e não mais em 01/12.\n\nO sistema nacional publicou o cronograma oficial (25/11/2026): a troca do formato da nota (Nota Técnica 009) em produção ficou para 07/12. Com a versão 1.6.31, o programa passaria para o formato novo já em 01/12, e as notas emitidas de 01 a 06/12 seriam recusadas.\n\nCom esta versão, as notas continuam no formato atual até 06/12 e passam sozinhas para o novo em 07/12, sem você mexer em nada. Fora isso, o programa é o mesmo da 1.6.31.\n\nAtualize antes de 01/12.\n\nPode atualizar sem receio: o pacote só substitui os arquivos do programa, e cadastro, certificado, numeração e as notas emitidas ficam onde estão.",
+    "sha256": "6c8db01d0d45f4d909844fb8defe14077c74110ca5f24077fa0cf1cc0f1951e2",
+    "tamanho": 54062205,
+    "notas": "Versão 1.6.33 — a nota no formato final da Nota Técnica 009, que entra em produção em 07/12/2026.\n\nEm 24/11/2026 o sistema nacional publicou a versão final do formato novo da NFS-e, com alguns campos em outro lugar. Com a versão 1.6.32, as notas emitidas a partir de 07/12 seriam recusadas; esta versão já monta a nota nesse formato final.\n\nAté 06/12 nada muda: as notas continuam no formato atual e passam sozinhas para o novo em 07/12, sem você mexer em nada. Fora isso, o programa é o mesmo da 1.6.32.\n\nAtualize antes de 07/12.\n\nPode atualizar sem receio: o pacote só substitui os arquivos do programa, e cadastro, certificado, numeração e as notas emitidas ficam onde estão.",
     "obrigatoria": true
   },
-  "assinatura": "B2Nwc5ulYErY4ooqcy86QJwtKaUurabGz+oz6jOLzpJhVaBAqXqGnLQNAJ5YpMEEWKYzteZOBjw9ZWDn9qzcwbiJzjffeYnQ4bpAb/XDwFcbiZsM5kD3sng7u7VtSXiaBqtBZ+lGEaO7uJhvfimU1ThQQ0mNVVEHBjVdyt5SZ4TSlaAHg+IGNQfVRWSpZxF7c9KQCL9FyYKG9AmY8cjsr1j2owF9Xa+9RPuS3o1O7ij/6bIJ1AKiLHcy0pZQP7OCKINCau5s2gxBEczYhjYbIdEyw7jyJhjoxIdWlpa1kzLOkk1TmgLgRugv2ZvC+fe767CTyLYKNDipBKzmf9Pg0w=="
+  "assinatura": "OcAZkymKD2X1CT1ysyrqLHERU7Y7+BRBDPyoYos6ENRwH/kBf1V/QnyG7cSvPtHGQSN25B+Vxu1m+FqZmPaJlk5N4+OPybkW2s5JlK/E5qIBe2CwVKVZA3uFPO+Qn2P4xO2SO34Gm0zhItJUH4R0lSI0VdfGd5v4rTeavCm3u/hT0Gmd3+fd8bucyv0rK39/1Dt9/4j0dlvdPQD4HZGZEijSTgfjzW3ZJaZpjNth7AJVm/YlxyKHZbecp8+pLJ5eQM3cdAihOjOPZQNYkZtcEddi+nMtWpIyTsA1Uevu1zP4yZWOkqsFAqi24y0eVjJxFBkg+uo0IEWH+C/1U2dm7g=="
 }
