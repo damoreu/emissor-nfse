@@ -1,14 +1,14 @@
 {
   "dados": {
-    "versao": "1.7.6",
-    "url": "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.6-teste/EmissorNFSe-1.7.6-teste.zip",
+    "versao": "1.7.7",
+    "url": "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.7-teste/EmissorNFSe-1.7.7-teste.zip",
     "urls": [
-      "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.6-teste/EmissorNFSe-1.7.6-teste.zip"
+      "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.7-teste/EmissorNFSe-1.7.7-teste.zip"
     ],
-    "sha256": "0f00254f5a159cf1255b2ac858a72b1421d737385c666ebf09745c2cfa727b6f",
-    "tamanho": 62808067,
-    "notas": "Versão 1.7.6 (TESTE) — emissão em lote grande sem tela de erro e caixa da descrição que estica para os lados.\n\nNa Emissão em lote, numa leva grande, adicionar um tomador (ou qualquer outro botão da leva) não troca mais a lista por uma tela de erro, e o que foi digitado não se perde.\n\nA caixa da descrição de cada linha da leva estica para os lados, não só para baixo — puxe pelo canto.\n\nFormato novo da NFS-e (07/12/2026): a nota já sai no leiaute publicado pelo sistema nacional em 24/11. Até 06/12 nada muda.\n\nTraz tudo da 1.7.5. Esta é uma versão de TESTE, antes de ir para os clientes: anote o que estranhar e avise quem cuida do Emissor no escritório.",
+    "sha256": "3606e7c177a31d2f7dd1bb32ebd6b4974dad14a9eec3adecaba7219beeb5d5e7",
+    "tamanho": 62808628,
+    "notas": "Versão 1.7.7 (TESTE) — a lista da emissão em lote não some mais ao adicionar um tomador.\n\nNa Emissão em lote, de vez em quando, depois de \"+ Adicionar tomador\" a lista da leva ficava em branco e só voltava na ação seguinte. As linhas não se perdiam, só não apareciam. Agora a lista aparece sempre.\n\nTraz tudo da 1.7.6. Esta é uma versão de TESTE, antes de ir para os clientes: anote o que estranhar e avise quem cuida do Emissor no escritório.",
     "obrigatoria": false
   },
-  "assinatura": "HxWRRgWaaKfuU/Gi2PVt9c4ujX3qnkWkicztYhrU8fTkGXMaiwxdpyxiRBK9BXNc4ZREFA5tsd94XVj5tEBWdWEUCsdMZK8huYnFWB0XPRzI/Fb2hpQ/u6kuFSEETBPgg9RUDjE7BhslU+IGBLP0D/oQ07+rCFHNak4B5HGaRR0UeiTzFm5hXNXMIIeg5gps0azKoI2MXO/TM+nWQd3rS+o3onCc8uwsYANd35I6ADS+fnmv0toZiCt5gEF2irJpQRuoClQxdp0FVhOfjZ480dXkajhOMi+qJI3rpMk/cweab8OqQaQ7LElWNBV7VdQcaLm5lXsCa/0mn7DNzvmlNg=="
+  "assinatura": "DJ2d16o9E3ftttW/SLPLnp+wmqk+N8T3EQgBFxdzth5zyaLLMdpVWuy34mpOsFOvCGN3tbsqRYevwRMiDqolDGubLvLm/TnlMjLfo91iCiLDU4q0pAD6R6fSXOghusVP9vJQ7dl7IHgH4mPPYNEWrKeqoyPO5BPIq7K87DP98VAXAhKKxA5cjlbva1Y/Y+kghV5zqYlgabwiM0EhAWb0kN5H+wiNcxbDOL9WKWqMRwrSZkSGnYt0KVFgAHhcr5cInVOIS1SucgFBdSDt5lN1Uxnbes0PfzV5Yrtizocxs5rjgYp57NvkTC/5pSqN9509lVsblDiwY9iQs6/5hkQDgw=="
 }
