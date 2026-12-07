@@ -1,14 +1,14 @@
 {
   "dados": {
-    "versao": "1.7.7",
-    "url": "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.7-teste/EmissorNFSe-1.7.7-teste.zip",
+    "versao": "1.7.8",
+    "url": "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.8-teste/EmissorNFSe-1.7.8-teste.zip",
     "urls": [
-      "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.7-teste/EmissorNFSe-1.7.7-teste.zip"
+      "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.8-teste/EmissorNFSe-1.7.8-teste.zip"
     ],
-    "sha256": "3606e7c177a31d2f7dd1bb32ebd6b4974dad14a9eec3adecaba7219beeb5d5e7",
-    "tamanho": 62808628,
-    "notas": "Versão 1.7.7 (TESTE) — a lista da emissão em lote não some mais ao adicionar um tomador.\n\nNa Emissão em lote, de vez em quando, depois de \"+ Adicionar tomador\" a lista da leva ficava em branco e só voltava na ação seguinte. As linhas não se perdiam, só não apareciam. Agora a lista aparece sempre.\n\nTraz tudo da 1.7.6. Esta é uma versão de TESTE, antes de ir para os clientes: anote o que estranhar e avise quem cuida do Emissor no escritório.",
+    "sha256": "56f224e697b249b7fa5f2017865bc1e5922ee105d0ed08674b146a32dc03edb2",
+    "tamanho": 62811266,
+    "notas": "Versão 1.7.8 (TESTE) — a nota continua no formato atual.\n\nEm 04/12/2026 o sistema nacional mudou o plano: o formato novo da NFS-e (Nota Técnica 009) só vale em endereços novos, que ainda vão ser divulgados, e o endereço que o emissor usa continua aceitando só o formato atual. Com a 1.7.7, as notas a partir de 07/12 sairiam no formato novo e seriam recusadas. Atualize antes de emitir.\n\nTambém: a chave nova da nota pode trazer letras, e consulta, download, cancelamento e busca no histórico já aceitam; o erro E0245 (cidade do cliente pessoa física não bate com a da Receita) ganhou explicação própria.\n\nTraz tudo da 1.7.7. Esta é uma versão de TESTE, antes de ir para os clientes: anote o que estranhar e avise quem cuida do Emissor.",
     "obrigatoria": false
   },
-  "assinatura": "DJ2d16o9E3ftttW/SLPLnp+wmqk+N8T3EQgBFxdzth5zyaLLMdpVWuy34mpOsFOvCGN3tbsqRYevwRMiDqolDGubLvLm/TnlMjLfo91iCiLDU4q0pAD6R6fSXOghusVP9vJQ7dl7IHgH4mPPYNEWrKeqoyPO5BPIq7K87DP98VAXAhKKxA5cjlbva1Y/Y+kghV5zqYlgabwiM0EhAWb0kN5H+wiNcxbDOL9WKWqMRwrSZkSGnYt0KVFgAHhcr5cInVOIS1SucgFBdSDt5lN1Uxnbes0PfzV5Yrtizocxs5rjgYp57NvkTC/5pSqN9509lVsblDiwY9iQs6/5hkQDgw=="
+  "assinatura": "WZVZFVpJKHmBe8c6RHqAebGJNahO7nXvHQH8x/XMghvgcQ1Z2KQBMaGeJW8lexv1jVBXFAWLWYlXAMBdqXALdBq8ZmDeeCWG4fUu39xLFl+eD02qtIiFfIs6QxDr8WTkGyZ+NbojQMBfw+//Tnw3nmKBUBQVvy5E4xt8Xfhnux2xyXfgAh/SEQiD95qB+yC6YZRx7qg64fEojjLmQPG3a6ukAMAY8Wvoi/E4mtNwRSdmtimNZocL+KS1oRyvGSIkOnasyLq2tdPGopAyVNyGr4U9VXYvVC1nhLLGsJ76u+yyxrl1teWW0zSEjXknctANy+ys/tsp7+H+6cCw8Eklwg=="
 }
