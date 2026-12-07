@@ -1,15 +1,15 @@
 {
   "dados": {
-    "versao": "1.6.33",
-    "url": "https://github.com/damoreu/emissor-nfse/releases/download/v1.6.33/EmissorNFSe-1.6.33.zip",
+    "versao": "1.6.34",
+    "url": "https://github.com/damoreu/emissor-nfse/releases/download/v1.6.34/EmissorNFSe-1.6.34.zip",
     "urls": [
-      "https://github.com/damoreu/emissor-nfse/releases/download/v1.6.33/EmissorNFSe-1.6.33.zip",
-      "https://raw.githubusercontent.com/damoreu/emissor-nfse/pacotes/EmissorNFSe-1.6.33.zip"
+      "https://github.com/damoreu/emissor-nfse/releases/download/v1.6.34/EmissorNFSe-1.6.34.zip",
+      "https://raw.githubusercontent.com/damoreu/emissor-nfse/pacotes/EmissorNFSe-1.6.34.zip"
     ],
-    "sha256": "6c8db01d0d45f4d909844fb8defe14077c74110ca5f24077fa0cf1cc0f1951e2",
-    "tamanho": 54062205,
-    "notas": "Versão 1.6.33 — a nota no formato final da Nota Técnica 009, que entra em produção em 07/12/2026.\n\nEm 24/11/2026 o sistema nacional publicou a versão final do formato novo da NFS-e, com alguns campos em outro lugar. Com a versão 1.6.32, as notas emitidas a partir de 07/12 seriam recusadas; esta versão já monta a nota nesse formato final.\n\nAté 06/12 nada muda: as notas continuam no formato atual e passam sozinhas para o novo em 07/12, sem você mexer em nada. Fora isso, o programa é o mesmo da 1.6.32.\n\nAtualize antes de 07/12.\n\nPode atualizar sem receio: o pacote só substitui os arquivos do programa, e cadastro, certificado, numeração e as notas emitidas ficam onde estão.",
+    "sha256": "62814ba4743efce57c5188a626aa90fd8b6b636899091dda58fac343eac6434f",
+    "tamanho": 54060574,
+    "notas": "Versão 1.6.34 — a nota continua no formato atual.\n\nEm 04/12/2026 o sistema nacional mudou o plano: o formato novo da NFS-e (Nota Técnica 009) só vale em endereços novos, que ainda vão ser divulgados, e o endereço que o emissor usa continua aceitando só o formato atual. Com a versão 1.6.33, as notas emitidas a partir de 07/12 sairiam no formato novo e seriam recusadas.\n\nVocê não precisa fazer nada: as notas seguem saindo como sempre. Quando o endereço novo sair, uma próxima versão troca tudo junto. Fora isso, o programa é o mesmo da 1.6.33.\n\nAtualize antes de emitir.\n\nPode atualizar sem receio: o pacote só substitui os arquivos do programa, e cadastro, certificado, numeração e as notas emitidas ficam onde estão.",
     "obrigatoria": true
   },
-  "assinatura": "OcAZkymKD2X1CT1ysyrqLHERU7Y7+BRBDPyoYos6ENRwH/kBf1V/QnyG7cSvPtHGQSN25B+Vxu1m+FqZmPaJlk5N4+OPybkW2s5JlK/E5qIBe2CwVKVZA3uFPO+Qn2P4xO2SO34Gm0zhItJUH4R0lSI0VdfGd5v4rTeavCm3u/hT0Gmd3+fd8bucyv0rK39/1Dt9/4j0dlvdPQD4HZGZEijSTgfjzW3ZJaZpjNth7AJVm/YlxyKHZbecp8+pLJ5eQM3cdAihOjOPZQNYkZtcEddi+nMtWpIyTsA1Uevu1zP4yZWOkqsFAqi24y0eVjJxFBkg+uo0IEWH+C/1U2dm7g=="
+  "assinatura": "o+EMeF+bLxNcPfkjur3kOl1MZ1zoBGIC+brsUmEMx9FcS8SyyQps2+C6DRpHNe9CGRZ7abAMOkwBsl6aKLmIjuc9/Yt8nodVU3awB9yToLo79MJKbwQ+k+xoHwMxt5X9Q0iiTxDrRvENDj6/gCLhii3WDCp4xbg70IVXTd+iRZwtIOWcZN3qvYeywzax7QjGJ5+H1xKZZu/f+E5YQ4j+ATH+7rlPF4QoDngosXjVSQZt1hES3tyRyW4akYkEmdUTRGFCTUQ5c7YxDuxPnWRVnKla8D1EBu2dfGixNgBgXzX2c2PC5yAG86R9y77Hl7jE0v7V/IDq7jSP+LJFMyVNbQ=="
 }
