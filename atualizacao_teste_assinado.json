@@ -1,14 +1,14 @@
 {
   "dados": {
-    "versao": "1.7.8",
-    "url": "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.8-teste/EmissorNFSe-1.7.8-teste.zip",
+    "versao": "1.7.9",
+    "url": "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.9-teste/EmissorNFSe-1.7.9-teste.zip",
     "urls": [
-      "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.8-teste/EmissorNFSe-1.7.8-teste.zip"
+      "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.9-teste/EmissorNFSe-1.7.9-teste.zip"
     ],
-    "sha256": "56f224e697b249b7fa5f2017865bc1e5922ee105d0ed08674b146a32dc03edb2",
-    "tamanho": 62811266,
-    "notas": "Versão 1.7.8 (TESTE) — a nota continua no formato atual.\n\nEm 04/12/2026 o sistema nacional mudou o plano: o formato novo da NFS-e (Nota Técnica 009) só vale em endereços novos, que ainda vão ser divulgados, e o endereço que o emissor usa continua aceitando só o formato atual. Com a 1.7.7, as notas a partir de 07/12 sairiam no formato novo e seriam recusadas. Atualize antes de emitir.\n\nTambém: a chave nova da nota pode trazer letras, e consulta, download, cancelamento e busca no histórico já aceitam; o erro E0245 (cidade do cliente pessoa física não bate com a da Receita) ganhou explicação própria.\n\nTraz tudo da 1.7.7. Esta é uma versão de TESTE, antes de ir para os clientes: anote o que estranhar e avise quem cuida do Emissor.",
+    "sha256": "680b85aaabe8df16d8698d7f514bb2f5e829972d749a1c02a86b1a37695c39a0",
+    "tamanho": 62823076,
+    "notas": "Versão 1.7.9 (TESTE) — preparada para o formato novo da NFS-e em 01/01/2027.\n\nA partir de 01/01/2027 a nota sai sozinha no leiaute da Nota Técnica 009 e vai para o endereço novo do sistema nacional. Até 31/12 nada muda.\n\nTambém: a conferência de cancelamento agora enxerga a nota cancelada no portal; a justificativa do cancelamento é limpa antes de sair e o aviso de texto curto aparece antes de confirmar; o PDF segue o modelo DANFSe v2.1 (os valores da nota continuam os mesmos); tabelas da Calculadora de Tributos 1.7.3.\n\nTraz tudo da 1.7.8. Esta é uma versão de TESTE, antes de ir para os clientes: anote o que estranhar e avise quem cuida do Emissor.",
     "obrigatoria": false
   },
-  "assinatura": "WZVZFVpJKHmBe8c6RHqAebGJNahO7nXvHQH8x/XMghvgcQ1Z2KQBMaGeJW8lexv1jVBXFAWLWYlXAMBdqXALdBq8ZmDeeCWG4fUu39xLFl+eD02qtIiFfIs6QxDr8WTkGyZ+NbojQMBfw+//Tnw3nmKBUBQVvy5E4xt8Xfhnux2xyXfgAh/SEQiD95qB+yC6YZRx7qg64fEojjLmQPG3a6ukAMAY8Wvoi/E4mtNwRSdmtimNZocL+KS1oRyvGSIkOnasyLq2tdPGopAyVNyGr4U9VXYvVC1nhLLGsJ76u+yyxrl1teWW0zSEjXknctANy+ys/tsp7+H+6cCw8Eklwg=="
+  "assinatura": "YOV1H9aqLVPZ8IaslmUQPHn1ng/LMuw9FDBX6qnH2XNBbeXZr+VCkMMD0vRKVltBlGYufVIGvZONcgkE10XcZJbaiLl+CZ8zXG+5AHYbsf8vBgr5F08H6TxKUrbkB2TGlpAV4zE63LlUOjgqcDLZJJF20NKjgQ/2FcYmGuSzQi96KZs1iQE4ZwIhWUWgS0rMlNQ4h86YJFa7WWV9cE4FZCRZiPmAwoV0eoqG05nec4lSV5hKUnROUZRi3QjKQEmv3zzJ5VsfylCppci7hCI0y7RKcUSSwU6fgtMiCsFwT0X0/ugG6F4+XhgY3/rcBrUxG3bjT8Sd2u+UOY2/fcaskA=="
 }
