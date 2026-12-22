@@ -1,14 +1,14 @@
 {
   "dados": {
-    "versao": "1.7.10",
-    "url": "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.10-teste/EmissorNFSe-1.7.10-teste.zip",
+    "versao": "1.7.11",
+    "url": "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.11-teste/EmissorNFSe-1.7.11-teste.zip",
     "urls": [
-      "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.10-teste/EmissorNFSe-1.7.10-teste.zip"
+      "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.11-teste/EmissorNFSe-1.7.11-teste.zip"
     ],
-    "sha256": "e439ee429482fc146ce4eac760fdbae8abe2e486a0cf2ad27fbb50a63cfaf7ac",
-    "tamanho": 62827597,
-    "notas": "Versão 1.7.10 (TESTE) — intermediário pela planilha na emissão em lote.\n\nA planilha da leva agora aceita as colunas 'CPF/CNPJ do intermediário' e 'Nome do intermediário': cada nota já entra com ele. Se o documento estiver errado, a nota entra desmarcada e com aviso.\n\nTraz tudo da 1.7.9. Esta é uma versão de TESTE, antes de ir para os clientes: anote o que estranhar e avise quem cuida do Emissor.",
+    "sha256": "5894edb04139bfb6a81a12dd668d968a546330a94ebf01629e740c717e4ce961",
+    "tamanho": 62828125,
+    "notas": "Versão 1.7.11 (TESTE) — aviso de texto comprido na nota.\n\nA descrição do serviço e as informações complementares agora mostram quantos caracteres já têm (o máximo é 2000). Passou, o Emissor avisa antes de enviar, em vez de a nota voltar com o erro E1235.\n\nTraz tudo da 1.7.10. Esta é uma versão de TESTE, antes de ir para os clientes: anote o que estranhar e avise quem cuida do Emissor.",
     "obrigatoria": false
   },
-  "assinatura": "F9ShsvKwIooQWDc8Cp9274BN6Vt6TxUht1a/g4N1x9/6fwYg4hAfALqe29GYrIE+LfF85IlP+t/5Fh+noh30qJ9WKWqcD3DAeXixD7t0k/KG75WHBvI65ogC1QTZjNimgC+HCrrAvBioV0VtCuqElMKOl2gWmxqlZ1apthaB4b+O/1uf3NhvatTS8yJqiao++lC7AwPhmlVr55cjqEmyRLChzty/m3Ksm9wBdzuaDcl72toGbXZjbdWdJ0YTSrfGzGl37VDJlCcHMpb+LeCcwhzOBsdO5Mp4GmfC1GrvmJTKmIMElkqF1OekFBC8tEeMSDZNSQiPVts7/aTF/ok38g=="
+  "assinatura": "SGfWASr4HbHDJ3PCwvwaQaNAGLrFF8rU4yCqKRdqq2Npae6RPm6TiNL7zYuF1idJXAq68t3W5qTWlptv36hfji2JN3mAzG5w/5EMdhFKN0pH/Zhy7waTQV5iw8JNiMf61KJQ2H6ClAVlT8b50OLSE7JqnR+vg1kE395CAUEiCFhoq591L+zT3LB6rWYaS8s1PYedsEfwX+jT8qX58VR5dKFC7vIl/eAwRq20FUREFJu/QODFS8uUejxWpmurpi4jTivZGJnRPafOICfq3gpK4FHDqgHnOIRNmfGLWBJqKVzBpdOcILFOmwKBRqvwSPYiDLYrCfBC21IoaZT6OwIurQ=="
 }
