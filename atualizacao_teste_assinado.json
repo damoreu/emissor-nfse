@@ -1,14 +1,15 @@
 {
   "dados": {
-    "versao": "1.7.13",
-    "url": "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.13-teste/EmissorNFSe-1.7.13-teste.zip",
+    "versao": "1.7.14",
+    "url": "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.14/EmissorNFSe-1.7.14.zip",
     "urls": [
-      "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.13-teste/EmissorNFSe-1.7.13-teste.zip"
+      "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.14/EmissorNFSe-1.7.14.zip",
+      "https://raw.githubusercontent.com/damoreu/emissor-nfse/pacotes/EmissorNFSe-1.7.14.zip"
     ],
-    "sha256": "03506a94dcd07a2ec69ab712c577d933ba86db1ad10b231cc103d35b502f4de0",
-    "tamanho": 62857738,
-    "notas": "Versão 1.7.13 (TESTE) — acertos para quem vem da versão antiga\n\nSubstituir nota: no Lucro Presumido e no Lucro Real, a tela nova recusava as notas emitidas na versão antiga, dizendo que o local da prestação tinha mudado. Agora elas são substituídas. Em 2027, a data da nota original volta sozinha para o formulário, mesmo com letras na chave.\n\nIBS/CBS: a classificação escolhida no cadastro da empresa ou na atividade salva continua valendo na nota seguinte e no “Voltar e corrigir”. Se a tabela da Receita não traz mais esse código para a atividade, a conferência avisa.\n\nCST do PIS/COFINS: a nota e a emissão em lote acompanham sempre o cadastro da empresa.\n\nTraz tudo da 1.7.12. Esta é uma versão de TESTE, antes de ir para os clientes: anote o que estranhar e avise quem cuida do Emissor.",
-    "obrigatoria": false
+    "sha256": "312c845c0628ca96ccc3e6f940d1b35fd1f276246eaed4a7407bfbadc4914aa1",
+    "tamanho": 62858545,
+    "notas": "Versão 1.7.14 — tela nova, pronta para 2027.\n\nO Emissor ganhou uma tela nova. O programa é o mesmo: empresas, clientes, notas, numeração, certificado e senha continuam como estão.\n\nEm 01/01/2027 a nota nacional passa a usar um formato novo, e esta versão troca sozinha nessa data. A versão 1.6.34 não acompanha essa mudança: atualize até 31/12/2026.\n\nCBS e IBS: a cobrança passou de janeiro para 01/03/2027, e o programa segue essa data. O STF ainda vai julgar esse adiamento. Se a data mudar, sai uma atualização.\n\nAntes de atualizar, termine o que estiver emitindo e feche o Emissor nos outros computadores que usam a mesma pasta.",
+    "obrigatoria": true
   },
-  "assinatura": "jEQGpKA08G0FHrqN5lKM2vlDn6NE6E2ur7oHVZZf2/lJDrAnZiJqM6doXmN7MXb7ZCSWncuFyq/0SIJQUOj1eNtErNGkaUPArOuAwYdIBTgnIk8+jZyGoPONxtx1+34aRgxraGgl21f84LYCll3TIKeZY5yYAxxT7zi4K8PLYJdRcGJU0BTm/XbEuki1+XJgKE+Ta5npG3BOi6c2F45DkmesO8d0kShfEAyCqzit43NuU13+5qgwbaswd2S1CYpotsxbe0mpOl1Vw/29/VzNDzkzoLmaTyLTmoBrZkAh2+XlvxuaITTP5TKiw7Bma0uAfTpe8YPBEqACIH/rRihV5g=="
+  "assinatura": "S9FxoQYwuut8ZxaHe+wCtFABqqHceNq8TuDYH3Qo+f+cqj2pgjK0YWiErzOmb6B+kkJZaf1NaQXL+bjI7F/QNRTFjTULkPxpcMNm97pb9fZ1HgYgClMlKzTrwL4Ch+WXZDeDNmb7Hav5jk7yLq1OiePMyPJM6zKuJIDqdq+VIt6cXq2cnZoVLOecpNmYWVRUb5VTD1L7gqpdXIB9VU53Vlai9LGBl2fdqpVGyTgkVITUfvKbZSoDOGMvb1QRck7vyLAVXuFCJyHavxwiQg1LmmuK4rJrPmKQsCWRKYDjnNkSE4bINP85sXhyxzfSe+kFqefj+6vdscO1gYODH3ADBQ=="
 }
