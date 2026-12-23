@@ -1,15 +1,15 @@
 {
   "dados": {
-    "versao": "1.6.34",
-    "url": "https://github.com/damoreu/emissor-nfse/releases/download/v1.6.34/EmissorNFSe-1.6.34.zip",
+    "versao": "1.7.14",
+    "url": "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.14/EmissorNFSe-1.7.14.zip",
     "urls": [
-      "https://github.com/damoreu/emissor-nfse/releases/download/v1.6.34/EmissorNFSe-1.6.34.zip",
-      "https://raw.githubusercontent.com/damoreu/emissor-nfse/pacotes/EmissorNFSe-1.6.34.zip"
+      "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.14/EmissorNFSe-1.7.14.zip",
+      "https://raw.githubusercontent.com/damoreu/emissor-nfse/pacotes/EmissorNFSe-1.7.14.zip"
     ],
-    "sha256": "62814ba4743efce57c5188a626aa90fd8b6b636899091dda58fac343eac6434f",
-    "tamanho": 54060574,
-    "notas": "Versão 1.6.34 — a nota continua no formato atual.\n\nEm 04/12/2026 o sistema nacional mudou o plano: o formato novo da NFS-e (Nota Técnica 009) só vale em endereços novos, que ainda vão ser divulgados, e o endereço que o emissor usa continua aceitando só o formato atual. Com a versão 1.6.33, as notas emitidas a partir de 07/12 sairiam no formato novo e seriam recusadas.\n\nVocê não precisa fazer nada: as notas seguem saindo como sempre. Quando o endereço novo sair, uma próxima versão troca tudo junto. Fora isso, o programa é o mesmo da 1.6.33.\n\nAtualize antes de emitir.\n\nPode atualizar sem receio: o pacote só substitui os arquivos do programa, e cadastro, certificado, numeração e as notas emitidas ficam onde estão.",
+    "sha256": "312c845c0628ca96ccc3e6f940d1b35fd1f276246eaed4a7407bfbadc4914aa1",
+    "tamanho": 62858545,
+    "notas": "Versão 1.7.14 — tela nova, pronta para 2027.\n\nO Emissor ganhou uma tela nova. O programa é o mesmo: empresas, clientes, notas, numeração, certificado e senha continuam como estão.\n\nEm 01/01/2027 a nota nacional passa a usar um formato novo, e esta versão troca sozinha nessa data. A versão 1.6.34 não acompanha essa mudança: atualize até 31/12/2026.\n\nCBS e IBS: a cobrança passou de janeiro para 01/03/2027, e o programa segue essa data. O STF ainda vai julgar esse adiamento. Se a data mudar, sai uma atualização.\n\nAntes de atualizar, termine o que estiver emitindo e feche o Emissor nos outros computadores que usam a mesma pasta.",
     "obrigatoria": true
   },
-  "assinatura": "o+EMeF+bLxNcPfkjur3kOl1MZ1zoBGIC+brsUmEMx9FcS8SyyQps2+C6DRpHNe9CGRZ7abAMOkwBsl6aKLmIjuc9/Yt8nodVU3awB9yToLo79MJKbwQ+k+xoHwMxt5X9Q0iiTxDrRvENDj6/gCLhii3WDCp4xbg70IVXTd+iRZwtIOWcZN3qvYeywzax7QjGJ5+H1xKZZu/f+E5YQ4j+ATH+7rlPF4QoDngosXjVSQZt1hES3tyRyW4akYkEmdUTRGFCTUQ5c7YxDuxPnWRVnKla8D1EBu2dfGixNgBgXzX2c2PC5yAG86R9y77Hl7jE0v7V/IDq7jSP+LJFMyVNbQ=="
+  "assinatura": "S9FxoQYwuut8ZxaHe+wCtFABqqHceNq8TuDYH3Qo+f+cqj2pgjK0YWiErzOmb6B+kkJZaf1NaQXL+bjI7F/QNRTFjTULkPxpcMNm97pb9fZ1HgYgClMlKzTrwL4Ch+WXZDeDNmb7Hav5jk7yLq1OiePMyPJM6zKuJIDqdq+VIt6cXq2cnZoVLOecpNmYWVRUb5VTD1L7gqpdXIB9VU53Vlai9LGBl2fdqpVGyTgkVITUfvKbZSoDOGMvb1QRck7vyLAVXuFCJyHavxwiQg1LmmuK4rJrPmKQsCWRKYDjnNkSE4bINP85sXhyxzfSe+kFqefj+6vdscO1gYODH3ADBQ=="
 }
