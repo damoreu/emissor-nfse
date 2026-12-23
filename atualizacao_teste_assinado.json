@@ -1,14 +1,14 @@
 {
   "dados": {
-    "versao": "1.7.12",
-    "url": "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.12-teste/EmissorNFSe-1.7.12-teste.zip",
+    "versao": "1.7.13",
+    "url": "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.13-teste/EmissorNFSe-1.7.13-teste.zip",
     "urls": [
-      "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.12-teste/EmissorNFSe-1.7.12-teste.zip"
+      "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.13-teste/EmissorNFSe-1.7.13-teste.zip"
     ],
-    "sha256": "3e154dd101bcad1e7a9b08c8e623351d2e9754593484f24e73052e2195fb2043",
-    "tamanho": 62853336,
-    "notas": "Versão 1.7.12 (TESTE) — emissão em lote e Cód. Trib. Mun.\n\nEmissão em lote: o cliente que você desmarca continua desmarcado no “Voltar e corrigir” e depois de “Salvar modelos”, naquela competência. A leva também lembra de todos os meses em que cada cliente já teve nota: faturar um mês atrasado não faz o mês atual voltar marcado. Num mês anterior ao que ela tem registrado, as linhas abrem desmarcadas, porque a nota pode já ter saído: confira em “Notas emitidas” e marque as que faltam.\n\nCód. Trib. Mun.: o campo tem 3 dígitos (ou fica em branco), e o Emissor confere antes de enviar, em vez de a nota voltar com o erro E1235.\n\nTraz tudo da 1.7.11. Esta é uma versão de TESTE, antes de ir para os clientes: anote o que estranhar e avise quem cuida do Emissor.",
+    "sha256": "03506a94dcd07a2ec69ab712c577d933ba86db1ad10b231cc103d35b502f4de0",
+    "tamanho": 62857738,
+    "notas": "Versão 1.7.13 (TESTE) — acertos para quem vem da versão antiga\n\nSubstituir nota: no Lucro Presumido e no Lucro Real, a tela nova recusava as notas emitidas na versão antiga, dizendo que o local da prestação tinha mudado. Agora elas são substituídas. Em 2027, a data da nota original volta sozinha para o formulário, mesmo com letras na chave.\n\nIBS/CBS: a classificação escolhida no cadastro da empresa ou na atividade salva continua valendo na nota seguinte e no “Voltar e corrigir”. Se a tabela da Receita não traz mais esse código para a atividade, a conferência avisa.\n\nCST do PIS/COFINS: a nota e a emissão em lote acompanham sempre o cadastro da empresa.\n\nTraz tudo da 1.7.12. Esta é uma versão de TESTE, antes de ir para os clientes: anote o que estranhar e avise quem cuida do Emissor.",
     "obrigatoria": false
   },
-  "assinatura": "jrD271gAhfsrbOuqHN7zIjbfe/5tzzQRi3UBD5ZnhAhIKWi8XU4zsWMjDZKx5QFNi+hieSgSqeDDgrkVsnuXexVTw/SWtttpjrwA+Ks59IkCM7jD0FB0DGZVBXveLYsxzwTsQvhm/XwnIJ91lfAxLAfUu7Q+i626O7tQg7jsFpFEVknspYYMGHEXpKEk4AWbkWKPBJt6pTydWQxy7NmOeWTwJQmKoX3rcZEXP5QemH9297tgseyYjrhOzdhXccH28ZJrlC35nqkRgLXRGc0T3Mnv7fzPzMvqLl/0PteZMGb6LyF2xuxTmDQ0FSltObXf4a3Ra6QKli6AWy5HR4Ojuw=="
+  "assinatura": "jEQGpKA08G0FHrqN5lKM2vlDn6NE6E2ur7oHVZZf2/lJDrAnZiJqM6doXmN7MXb7ZCSWncuFyq/0SIJQUOj1eNtErNGkaUPArOuAwYdIBTgnIk8+jZyGoPONxtx1+34aRgxraGgl21f84LYCll3TIKeZY5yYAxxT7zi4K8PLYJdRcGJU0BTm/XbEuki1+XJgKE+Ta5npG3BOi6c2F45DkmesO8d0kShfEAyCqzit43NuU13+5qgwbaswd2S1CYpotsxbe0mpOl1Vw/29/VzNDzkzoLmaTyLTmoBrZkAh2+XlvxuaITTP5TKiw7Bma0uAfTpe8YPBEqACIH/rRihV5g=="
 }
