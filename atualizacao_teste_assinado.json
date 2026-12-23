@@ -1,14 +1,14 @@
 {
   "dados": {
-    "versao": "1.7.11",
-    "url": "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.11-teste/EmissorNFSe-1.7.11-teste.zip",
+    "versao": "1.7.12",
+    "url": "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.12-teste/EmissorNFSe-1.7.12-teste.zip",
     "urls": [
-      "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.11-teste/EmissorNFSe-1.7.11-teste.zip"
+      "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.12-teste/EmissorNFSe-1.7.12-teste.zip"
     ],
-    "sha256": "5894edb04139bfb6a81a12dd668d968a546330a94ebf01629e740c717e4ce961",
-    "tamanho": 62828125,
-    "notas": "Versão 1.7.11 (TESTE) — aviso de texto comprido na nota.\n\nA descrição do serviço e as informações complementares agora mostram quantos caracteres já têm (o máximo é 2000). Passou, o Emissor avisa antes de enviar, em vez de a nota voltar com o erro E1235.\n\nTraz tudo da 1.7.10. Esta é uma versão de TESTE, antes de ir para os clientes: anote o que estranhar e avise quem cuida do Emissor.",
+    "sha256": "3e154dd101bcad1e7a9b08c8e623351d2e9754593484f24e73052e2195fb2043",
+    "tamanho": 62853336,
+    "notas": "Versão 1.7.12 (TESTE) — emissão em lote e Cód. Trib. Mun.\n\nEmissão em lote: o cliente que você desmarca continua desmarcado no “Voltar e corrigir” e depois de “Salvar modelos”, naquela competência. A leva também lembra de todos os meses em que cada cliente já teve nota: faturar um mês atrasado não faz o mês atual voltar marcado. Num mês anterior ao que ela tem registrado, as linhas abrem desmarcadas, porque a nota pode já ter saído: confira em “Notas emitidas” e marque as que faltam.\n\nCód. Trib. Mun.: o campo tem 3 dígitos (ou fica em branco), e o Emissor confere antes de enviar, em vez de a nota voltar com o erro E1235.\n\nTraz tudo da 1.7.11. Esta é uma versão de TESTE, antes de ir para os clientes: anote o que estranhar e avise quem cuida do Emissor.",
     "obrigatoria": false
   },
-  "assinatura": "SGfWASr4HbHDJ3PCwvwaQaNAGLrFF8rU4yCqKRdqq2Npae6RPm6TiNL7zYuF1idJXAq68t3W5qTWlptv36hfji2JN3mAzG5w/5EMdhFKN0pH/Zhy7waTQV5iw8JNiMf61KJQ2H6ClAVlT8b50OLSE7JqnR+vg1kE395CAUEiCFhoq591L+zT3LB6rWYaS8s1PYedsEfwX+jT8qX58VR5dKFC7vIl/eAwRq20FUREFJu/QODFS8uUejxWpmurpi4jTivZGJnRPafOICfq3gpK4FHDqgHnOIRNmfGLWBJqKVzBpdOcILFOmwKBRqvwSPYiDLYrCfBC21IoaZT6OwIurQ=="
+  "assinatura": "jrD271gAhfsrbOuqHN7zIjbfe/5tzzQRi3UBD5ZnhAhIKWi8XU4zsWMjDZKx5QFNi+hieSgSqeDDgrkVsnuXexVTw/SWtttpjrwA+Ks59IkCM7jD0FB0DGZVBXveLYsxzwTsQvhm/XwnIJ91lfAxLAfUu7Q+i626O7tQg7jsFpFEVknspYYMGHEXpKEk4AWbkWKPBJt6pTydWQxy7NmOeWTwJQmKoX3rcZEXP5QemH9297tgseyYjrhOzdhXccH28ZJrlC35nqkRgLXRGc0T3Mnv7fzPzMvqLl/0PteZMGb6LyF2xuxTmDQ0FSltObXf4a3Ra6QKli6AWy5HR4Ojuw=="
 }
