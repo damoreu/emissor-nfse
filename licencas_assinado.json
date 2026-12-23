@@ -1,6 +1,6 @@
 {
   "dados": {
-    "gerado_em": "2026-12-02",
+    "gerado_em": "2026-12-23",
     "licencas": {
       "08414345000101": {
         "ativo": true,
@@ -77,8 +77,12 @@
       "37943996000189": {
         "ativo": true,
         "validade": "2027-12-31"
+      },
+      "14710590000150": {
+        "ativo": true,
+        "validade": "2027-08-31"
       }
     }
   },
-  "assinatura": "LPczLKxvGWCdVOyjFXA5zAN496xPoQIE7rxVtPzPep/6cSON3AbrBUTFAMDj5GA/GKthaQ/zkOt8sru2qPV/FoFqjFxsqp9LZiQ5m7wvcmN5lLtNoOFMPGOz2bXke6l9ZPo1FA5RkDHKeups+E6GBlG/hFQUSG43o7QR/C7hgN0UT+8gch/LZyfocuqhVp+WE0SKFf/A3SZzOYvaYNUiPLpTCiBPtzv2nHWE1pBpwC+ygnYm7xR3KrcZ6ah2tvms8f4QuztZAnWUiJ62N/CQ5HHrwy+nWKNp8TBHpVhyk3BhZlTBBxo73XuQz12IoO0cVFJGx7vqBrc5DFVQzYJoeg=="
+  "assinatura": "HZIhll+OdW44gCc1O6Q0047s8g2fo/XkZS/15Xo0GMeVBp/4Es7cRxd7/d5QU7tel6QJm16CrxqVwEyjQZU8leIitYL+I5u7YI5kroEJrltobX8EVEI0ma1xIbUUvnAaRAGRVRUe1SYnf8n1tz3IcJ/VPP3XSFTWfupi02mZugWfKtnWH+tpvAyzHUF2KAXo3TIrR9JzUyELS/JYl/eEVJOomDaQylfe5a6Qok1kOR9RU/6CzwrYzeaZSXkP9aooEQmmk4Az5Xj2IvHfeHC5BrTh6GiZ2VfUgTriO1gmRndqgWJxrxZTgOUwEwIKPYyNq3rXdc6nbZaMSpSK+zjZGQ=="
 }
