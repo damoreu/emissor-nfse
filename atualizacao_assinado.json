@@ -1,15 +1,15 @@
 {
   "dados": {
-    "versao": "1.7.16",
-    "url": "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.16/EmissorNFSe-1.7.16.zip",
+    "versao": "1.7.17",
+    "url": "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.17/EmissorNFSe-1.7.17.zip",
     "urls": [
-      "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.16/EmissorNFSe-1.7.16.zip",
-      "https://raw.githubusercontent.com/damoreu/emissor-nfse/pacotes/EmissorNFSe-1.7.16.zip"
+      "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.17/EmissorNFSe-1.7.17.zip",
+      "https://raw.githubusercontent.com/damoreu/emissor-nfse/pacotes/EmissorNFSe-1.7.17.zip"
     ],
-    "sha256": "5296d3b31b54b04931b79620533f2e999f00234f232326981dc0c1336d69d635",
-    "tamanho": 62893447,
-    "notas": "Versão 1.7.16 — alíquotas de 2027 e emissão em lote.\n\nNas notas de 2027, a prévia mostra a CBS e o IBS com as alíquotas que a Receita publicou em 29/12/2026: CBS 10,4% e IBS 0,1%, já com a redução da atividade, quando há. Até 28/02/2027 esses valores são só informativos: não são cobrados nem somam no valor da nota.\n\nEmissão em lote: quando a planilha traz mais uma nota para um cliente que já tem nota no mês, o Emissor agora pergunta “É uma nota a mais?”.\n\nSe você ainda está na 1.6.34, atualize até 31/12/2026: em 01/01/2027 a nota nacional muda de formato, e a 1.6.34 não acompanha. O programa ganha uma tela nova, e empresas, clientes, notas, numeração, certificado e senha continuam como estão.\n\nAntes de atualizar, termine o que estiver emitindo e feche o Emissor nos outros computadores que usam a mesma pasta.",
+    "sha256": "285fd2b977cc72709dae519e9e9ebf28290d8ba227f5c2f35435a75783ee3671",
+    "tamanho": 62894297,
+    "notas": "Versão 1.7.17 — emissão em lote mais rápida para abrir.\n\nDepois de EMITIR A LEVA, a tela do andamento abre logo e mostra quantas notas estão na fila. Antes, numa leva grande, ela ficava parada até registrar todas as notas, já com notas saindo.\n\nQuem já está na 1.7.16 pode atualizar com calma: só isso muda.\n\nSe você ainda está na 1.6.34, atualize até 31/12/2026: em janeiro e fevereiro, o PDF dela soma a CBS e o IBS no valor da nota, e a cobrança só começa em 01/03/2027. O programa ganha uma tela nova, e empresas, clientes, notas, numeração, certificado e senha continuam como estão.\n\nAntes de atualizar, termine o que estiver emitindo e feche o Emissor nos outros computadores que usam a mesma pasta.",
     "obrigatoria": true
   },
-  "assinatura": "FBpXjPAASA7DmkGadIEP2paX9+qrOtlDBhiKSHVfwWvB05gh4sbv44pZG0W7OdHtqQTp2/B4qmNQfJ34oc+x+yooFP4QPLvwp9bb8rfbeLuOwtrZvh+7PKfzq4bf3+8oA07E3JyD2RNhh8UQkuINwFKiyZb07Xpv7uY4PbHUcLp7pzVC73RZXeUtSpeQFLmsqShgbAMDn+c8LeP7zhPlrgU7X0Mh5AuTUtd19+XOx6hEU2JHF7gEXdT5Vf6gaViFXBi1OlE2Fin+3183qf8i6d2NJ7My2JRx6+y7CRD4oljtnXw/8he2RNi9rGbP9UnkEGtJpkOJJ1T5WfTG9FyVhA=="
+  "assinatura": "d/Ry2XmHfTWeS0tdrMn5bWvph18VzHnAEEcS1P8iYYtP5QMqMIEmgI6xVBTpyE2IsDtxAOmbQm8qFvlJjpRVCXoxR66Bbru5zQLn86KAskxhoE0tRQVB99KlfpLka/+zfUtiDWXw15h4gGiOCUtwN4lPud67rM0dMyEVgc2DXKjhtD5ZoC41fdS6WJMWQpcdHAo0p6C15PXVrK4U3zeNGwtWHdeWf+hz50MVJ87jNYNqTABouTKsvGVHtwgqm0IV+ipnXIpGWqKXEE596hOi5WuvvRVd/mACEHdbNkyYLwsdzoDOMPz9kE7aOwcJPZn2f7TRnGysm994rnwmBAF4gA=="
 }
