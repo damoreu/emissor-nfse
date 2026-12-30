@@ -1,14 +1,14 @@
 {
   "dados": {
-    "versao": "1.7.15",
-    "url": "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.15-teste/EmissorNFSe-1.7.15-teste.zip",
+    "versao": "1.7.16",
+    "url": "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.16-teste/EmissorNFSe-1.7.16-teste.zip",
     "urls": [
-      "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.15-teste/EmissorNFSe-1.7.15-teste.zip"
+      "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.16-teste/EmissorNFSe-1.7.16-teste.zip"
     ],
-    "sha256": "a6d488b1a66e908c91705809ad0df523cd054dcaa71632632114d55a2c456714",
-    "tamanho": 62892220,
-    "notas": "Versão 1.7.15 (TESTE) — emissão em lote pergunta “É uma nota a mais?”\n\nA planilha traz mais uma nota para quem já tem nota no mês, com outro valor ou outra descrição? O Emissor agora pergunta. Com Sim, ela entra na leva marcada, para você conferir antes de emitir. Com Não, fica de fora. Antes ela era barrada como nota que já saiu.\n\nQuando não dá para saber qual das notas do cliente já saiu, nenhuma delas entra, para não sair em dobro, e a tela diz de quem são.\n\nO “Importar valores do mês” não pergunta: diz quem ficou de fora.\n\nTraz tudo da 1.7.14. Esta é uma versão de teste, só para esta máquina. Antes de atualizar, termine o que estiver emitindo.",
+    "sha256": "5296d3b31b54b04931b79620533f2e999f00234f232326981dc0c1336d69d635",
+    "tamanho": 62893447,
+    "notas": "Versão 1.7.16 (TESTE) — prévia da nota com as alíquotas de 2027.\n\nNas notas de 2027, a prévia mostra a CBS e o IBS com as alíquotas que a Receita publicou em 29/12/2026: CBS 10,4% e IBS 0,1%, já com a redução da atividade, quando há. Antes, a tela dizia que elas ainda não tinham saído.\n\nAté 28/02/2027 esses valores são só informativos: não são cobrados nem somam no valor da nota.\n\nTraz tudo da 1.7.15. Esta é uma versão de teste, só para esta máquina. Antes de atualizar, termine o que estiver emitindo.",
     "obrigatoria": false
   },
-  "assinatura": "UIs5RzV21jPwI5drQd6GpzKQxlNxHAQ87omkF7DcIhQsRFj9fonYH/PFB6/Gm5yoEp/VMTL5KnvXFSBPNHz+e/MHHlWPIpu1VTD50BJNTnLVnBAqpB+PTZYbRxAnCi1EAeUXUr6fhZpzCo+BLtE4Q7RvS+yabuNkYqRbWIo4bLliaPUsThADZ5MJv9/J2WosfHUq4ssn3RR0+W9JFsC683VBMwuBYypjr+edefCzj9G00ugCTsefOjM72bq83WiSXnIAnM1jt+ZfijHF+enGsr2ZPMSxEMYiBP4KyZdq8xbthKKCkyQgCgEpnfeQR7jx/NCfAlw1Oho7zTpp6ZxHuA=="
+  "assinatura": "D6ttlyRckVmwCOY1uM2TC8s16UxxFspCO+SMq22xQeYpQsV8i578oTbCUb80OOh6zaPJD6CyEavqjiCmnfIlxdRkPFAHRBuFT+r433dEc6AZh93bEyJ8NVPc/deTt+V2TPh+go9H+7TE92LR5txd2FYc8MD57mMaa9BckKFJj827U+Zcwx5SkOIDVwkGlUPkdGdyPK7VhWtr6rmovzv/r8NAFMCHbJkShpN1ZJe+16/bl4wvQ4nW+KTfjZsXRwEQGMNnbKITCGTRP4LGHs5gyU+q43vpU6bV2vtooJsiVdfGm99YIrHarFcqvXiqk4oMdGPFHMK/Z+httFdpIBVXpw=="
 }
