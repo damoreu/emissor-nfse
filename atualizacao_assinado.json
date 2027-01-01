@@ -1,15 +1,15 @@
 {
   "dados": {
-    "versao": "1.7.17",
-    "url": "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.17/EmissorNFSe-1.7.17.zip",
+    "versao": "1.7.18",
+    "url": "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.18/EmissorNFSe-1.7.18.zip",
     "urls": [
-      "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.17/EmissorNFSe-1.7.17.zip",
-      "https://raw.githubusercontent.com/damoreu/emissor-nfse/pacotes/EmissorNFSe-1.7.17.zip"
+      "https://github.com/damoreu/emissor-nfse/releases/download/v1.7.18/EmissorNFSe-1.7.18.zip",
+      "https://raw.githubusercontent.com/damoreu/emissor-nfse/pacotes/EmissorNFSe-1.7.18.zip"
     ],
-    "sha256": "285fd2b977cc72709dae519e9e9ebf28290d8ba227f5c2f35435a75783ee3671",
-    "tamanho": 62894297,
-    "notas": "Versão 1.7.17 — emissão em lote mais rápida para abrir.\n\nDepois de EMITIR A LEVA, a tela do andamento abre logo e mostra quantas notas estão na fila. Antes, numa leva grande, ela ficava parada até registrar todas as notas, já com notas saindo.\n\nQuem já está na 1.7.16 pode atualizar com calma: só isso muda.\n\nSe você ainda está na 1.6.34, atualize até 31/12/2026: em janeiro e fevereiro, o PDF dela soma a CBS e o IBS no valor da nota, e a cobrança só começa em 01/03/2027. O programa ganha uma tela nova, e empresas, clientes, notas, numeração, certificado e senha continuam como estão.\n\nAntes de atualizar, termine o que estiver emitindo e feche o Emissor nos outros computadores que usam a mesma pasta.",
+    "sha256": "ff9de3304b9a70dcc963f7229204dcf222a3b3026790eb9a552135c2bfb6928d",
+    "tamanho": 63098024,
+    "notas": "Versão 1.7.18 — notas que sumiam da lista, PDF que não abria e erros de digitação.\n\nQuando o antivírus segurava os arquivos do Emissor, Notas emitidas vinha menor ou vazia, algum PDF não abria, o programa podia não abrir e a atualização não entrava. Agora ele espera, tenta de novo e diz o que fazer. Nota que já tinha sumido volta por Ferramentas › Conferir com a SEFIN.\n\nNa emissão em lote, 1.500 digitado na tela virava R$ 1,50: agora vale R$ 1.500,00. Se você digitou valores assim nesta tela, confira as notas já emitidas.\n\nQuem emite por mais de uma empresa: trocar de empresa (F8) logo depois de emitir levava o código de serviço da anterior para a nota da outra. Está corrigido; confira o código das notas de dezembro.\n\nAntes de emitir, a tela avisa quando o valor foge do costume, o CPF é de outra pessoa ou a nota igual já saiu. E dá para salvar o PDF e o XML com o valor no nome do arquivo.\n\nSe você ainda está na 1.6.34, atualize antes de emitir em janeiro: o PDF dela soma a CBS e o IBS no valor da nota, e a cobrança só começa em 01/03/2027.\n\nAntes de atualizar, termine o que estiver emitindo e feche o Emissor nos outros computadores que usam a mesma pasta.",
     "obrigatoria": true
   },
-  "assinatura": "d/Ry2XmHfTWeS0tdrMn5bWvph18VzHnAEEcS1P8iYYtP5QMqMIEmgI6xVBTpyE2IsDtxAOmbQm8qFvlJjpRVCXoxR66Bbru5zQLn86KAskxhoE0tRQVB99KlfpLka/+zfUtiDWXw15h4gGiOCUtwN4lPud67rM0dMyEVgc2DXKjhtD5ZoC41fdS6WJMWQpcdHAo0p6C15PXVrK4U3zeNGwtWHdeWf+hz50MVJ87jNYNqTABouTKsvGVHtwgqm0IV+ipnXIpGWqKXEE596hOi5WuvvRVd/mACEHdbNkyYLwsdzoDOMPz9kE7aOwcJPZn2f7TRnGysm994rnwmBAF4gA=="
+  "assinatura": "mqSM93YYm7IJsdwD3Zx8tWsmdW5sCgre48YEGM9WQkE5/fhAEYsbg1Bwm10JzHqVdd4QFK7IYzUjY797vxJEdaoPcZIvgcNgwtZNIacGZvyU9Fa15gJWBWUEtGcfYk/6VOHsJVAZQUhwhd5dkxVVhD9EiE1uI66c6FJiHfMA/Z1oXTyzlmcj0/VYEUtRro+Ni2p1i2+yfTH8uDmKNUrH8Eo4RUcOBUsgsAG40pWt8WovxB5rW6PCAoBZnurA34g8zQxP8vNV5jLr5aaD09JfgqP5iPmV8qEgIp94BP3layNMAAh9BLtvF4rjyKJdislSyJ/w0T/ee+Ks6z2fj9LhXw=="
 }
